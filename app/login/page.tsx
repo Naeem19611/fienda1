@@ -188,9 +188,13 @@ const MyAccountPage = () => {
             <span className="flex-shrink mx-3 text-[10px] italic text-gray-500 uppercase tracking-tight">Ou connectez-vous with un réseau social</span>
             <div className="flex-grow border-t border-[#b8b3a9]"></div>
           </div>
-          <button className="w-full bg-[#f2e6cf] hover:bg-[#e9dab9] py-4 text-[13px] font-bold uppercase tracking-[0.2em] border border-[#d3c7ad]">Facebook</button>
-        </div>
+          <button className="w-full bg-[#f2e6cf] hover:bg-[#e9dab9] mb-4 py-4 text-[13px] font-bold uppercase tracking-[0.2em] border border-[#d3c7ad]">Facebook</button>
 
+           <button className="w-full bg-[#f2e6cf] hover:bg-[#e9dab9] py-4 text-[13px] font-bold uppercase tracking-[0.2em] border border-[#d3c7ad]">
+                  Google
+                </button>
+        </div>
+                   
         <div className="bg-[#e1ddd4] border border-[#ccc7bc] p-8 md:p-14">
           <h2 className="text-xl md:text-3xl font-bold mb-8 tracking-widest uppercase">S'inscrire</h2>
           <form className="space-y-6">
